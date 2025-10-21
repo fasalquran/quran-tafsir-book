@@ -1,0 +1,23 @@
+site_name: Memahami Arsitektur Al-Quran
+theme:
+  name: material
+  palette:
+    scheme: default
+  features:
+    - content.code.copy
+    - search.suggest
+    - navigation.sections
+  direction: ltr  # Use 'rtl' for Arabic sections
+nav:
+  - Buku: book.md
+plugins:
+  - search
+markdown_extensions:
+  - tables
+  - fenced_code
+  - attr_list
+  - pymdownx.emoji
+extra:
+  analytics:
+    provider: google
+    property: G-XXXXXXX  # Replace with your Google Analytics ID
