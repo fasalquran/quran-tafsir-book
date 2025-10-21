@@ -1,0 +1,18 @@
+mkdir .github\workflows
+echo name: Build Book>.github\workflows\build.yml
+echo on: push>>.github\workflows\build.yml
+echo jobs:>>.github\workflows\build.yml
+echo   build:>>.github\workflows\build.yml
+echo     runs-on: ubuntu-latest>>.github\workflows\build.yml
+echo     steps:>>.github\workflows\build.yml
+echo       - uses: actions/checkout@v3>>.github\workflows\build.yml
+echo       - run: pip install mkdocs weasyprint pandoc>>.github\workflows\build.yml
+echo       - run: mkdocs build>>.github\workflows\build.yml
+echo       - run: weasyprint site/book/index.html book.pdf>>.github\workflows\build.yml
+echo       - run: pandoc docs/book.md -o book.epub>>.github\workflows\build.yml
+echo       - uses: actions/upload-artifact@v3>>.github\workflows\build.yml
+echo         with:>>.github\workflows\build.yml
+echo           name: book>>.github\workflows\build.yml
+echo           path: ^|>>.github\workflows\build.yml
+echo             book.pdf>>.github\workflows\build.yml
+echo             book.epub>>.github\workflows\build.yml
