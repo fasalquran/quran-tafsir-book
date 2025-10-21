@@ -1,0 +1,24 @@
+site_name: Memahami Arsitektur Al-Quran
+theme:
+  name: material
+  palette:
+    scheme: default
+  features:
+    - content.code.copy  # Tombol salin kode
+    - search.suggest     # Pencarian otomatis
+nav:
+  - Pendahuluan: index.md
+  - Bab 1 - Kebuntuan dalam Tafsir: bab1-kebuntuan.md
+  - Bab 2 - Al-Huruf al-Muqattaat: bab2-huruf-muqattaat.md
+  - Bab 3 - Lima Set Fondasional: bab3-lima-set.md
+  - Bab 4 - Pola Akhir Ayat: bab4-pola-akhir-ayat.md
+  - Bab 5 - Validasi Naratif: bab5-validasi-naratif.md
+  - Bab 6 - Implikasi Tafsir: bab6-implikasi-tafsir.md
+  - Bab 7 - Yurisprudensi Berbasis Al-Quran: bab7-yurisprudensi.md
+  - Bab 8 - Kesimpulan: bab8-kesimpulan.md
+  - Lampiran: lampiran.md
+plugins:
+  - search
+markdown_extensions:
+  - tables
+  - fenced_code
